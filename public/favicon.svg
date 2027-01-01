@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#f3efe8"/>
+  <rect x="1.5" y="1.5" width="29" height="29" rx="6" fill="none" stroke="#2f6a52" stroke-width="2"/>
+  <text
+    x="16"
+    y="17.5"
+    text-anchor="middle"
+    dominant-baseline="central"
+    font-family="Georgia, 'Iowan Old Style', 'Times New Roman', serif"
+    font-size="18"
+    font-weight="600"
+    fill="#1e1b17"
+  >S</text>
+</svg>

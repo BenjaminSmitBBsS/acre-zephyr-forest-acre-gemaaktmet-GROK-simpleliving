@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Sanne Keizer",
+      "hasCanvas": false,
+      "bodyTextLen": 1426,
+      "bodyTextHash": "4b5b657084dba9db0621d4b71a32a4cbacbafe96b37eced96418aa190f83eff1",
+      "bodyTextPrefix": "Naar inhoud Sanne Keizer Voor wie Werkwijze Vragen Contact Kenni",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Sanne Keizer",
+      "hasCanvas": false,
+      "bodyTextLen": 1426,
+      "bodyTextHash": "4b5b657084dba9db0621d4b71a32a4cbacbafe96b37eced96418aa190f83eff1",
+      "bodyTextPrefix": "Naar inhoud Sanne Keizer Voor wie Werkwijze Vragen Contact Kenni",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}

@@ -1,0 +1,345 @@
+:root {
+  --paper: #f3efe8;
+  --sheet: #faf8f4;
+  --ink: #1e1b17;
+  --muted: #6a635b;
+  --line: #e3dcd2;
+  --accent: #2f6a52;
+  --accent-deep: #245743;
+  --accent-ink: #f7f4ee;
+  --serif: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --wrap: 64rem;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+h1, h2, h3, .brand, .note > p, .points span, .steps span {
+  font-family: var(--serif);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+h1, h2, h3 { text-wrap: balance; }
+p { text-wrap: pretty; }
+
+a { color: inherit; }
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.skip {
+  position: absolute;
+  left: 0.75rem;
+  top: 0.75rem;
+  transform: translateY(-150%);
+  background: var(--sheet);
+  padding: 0.5rem 1rem;
+}
+
+.skip:focus { transform: none; }
+
+.wrap {
+  width: min(var(--wrap), calc(100% - 2.5rem));
+  margin-inline: auto;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  border-bottom: 1px solid var(--line);
+  background: color-mix(in srgb, var(--paper) 95%, transparent);
+  backdrop-filter: blur(8px);
+}
+
+.header-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  padding: 1rem 0;
+}
+
+.brand {
+  font-size: 1.25rem;
+  text-decoration: none;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  width: 100%;
+  order: 3;
+}
+
+nav a {
+  color: var(--muted);
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+nav a:hover { color: var(--ink); }
+
+.header-bar .button { margin-left: auto; }
+
+.kicker {
+  margin: 0;
+  color: var(--accent);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+h1 {
+  margin: 1rem 0 0;
+  max-width: 16ch;
+  font-size: clamp(2.4rem, 5vw, 3.4rem);
+  line-height: 1.08;
+}
+
+h2 {
+  margin: 0.75rem 0 0;
+  max-width: 16ch;
+  font-size: clamp(2rem, 4vw, 2.6rem);
+  line-height: 1.15;
+}
+
+h3 { margin: 0; font-size: 1.5rem; }
+
+.lead, .points p, .steps p, .faq p, address p:last-child {
+  color: var(--muted);
+}
+
+.lead {
+  max-width: 38rem;
+  margin: 1.25rem 0 0;
+  font-size: 1.15rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 3rem;
+  padding: 0 1.4rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover { background: var(--accent-deep); }
+
+.button-quiet {
+  background: var(--sheet);
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+.button-quiet:hover {
+  background: var(--sheet);
+  border-color: var(--ink);
+}
+
+.hero {
+  display: grid;
+  gap: 3rem;
+  padding: 4rem 0 5rem;
+}
+
+.note {
+  align-self: end;
+  padding: 1.75rem;
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--sheet);
+}
+
+.note > p {
+  margin: 0;
+  font-size: 1.5rem;
+  line-height: 1.3;
+}
+
+.note dl {
+  margin: 1.5rem 0 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.note div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 0.9rem;
+  font-size: 0.95rem;
+}
+
+.note dt { color: var(--muted); }
+.note dd { margin: 0; }
+
+section { scroll-margin-top: 5.5rem; }
+
+#voor-wie, #vragen, #contact {
+  border-top: 1px solid var(--line);
+}
+
+#voor-wie .wrap,
+#werkwijze .wrap,
+#vragen .wrap,
+.contact {
+  padding: 5rem 0;
+}
+
+.band {
+  border-top: 1px solid var(--line);
+  background: var(--sheet);
+}
+
+.points {
+  margin: 3rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.points li {
+  display: grid;
+  gap: 0.75rem;
+  padding: 2rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.points span,
+.steps span {
+  color: var(--accent);
+  font-size: 1.7rem;
+}
+
+.points p, .steps p { margin: 0.6rem 0 0; }
+
+.steps {
+  display: grid;
+  gap: 2.5rem;
+  margin: 3rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.steps span { font-size: 2.4rem; }
+
+.faq {
+  max-width: 40rem;
+  margin-top: 2.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.faq details { border-bottom: 1px solid var(--line); }
+
+.faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  min-height: 3.5rem;
+  padding: 0.8rem 0;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq summary::-webkit-details-marker { display: none; }
+
+.faq summary::after {
+  content: "+";
+  color: var(--accent);
+  font-family: var(--serif);
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.faq details[open] summary::after { content: "–"; }
+
+.faq p { margin: 0 0 1.2rem; }
+
+.contact {
+  display: grid;
+  gap: 3rem;
+}
+
+address { margin-top: 2rem; font-style: normal; }
+address p { margin: 0.2rem 0; }
+address a {
+  text-underline-offset: 0.25rem;
+}
+
+form {
+  display: grid;
+  gap: 0.45rem;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--sheet);
+}
+
+label { margin-top: 0.6rem; font-size: 0.95rem; font-weight: 600; }
+
+input, textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+  background: var(--paper);
+  color: inherit;
+  font: inherit;
+  padding: 0.75rem 1rem;
+}
+
+input { min-height: 3rem; }
+
+form .button { margin-top: 0.8rem; }
+
+@media (min-width: 760px) {
+  nav {
+    order: 0;
+    width: auto;
+    flex: 1;
+    justify-content: center;
+  }
+
+  .hero { grid-template-columns: 1.3fr 0.7fr; padding-top: 6rem; }
+  .points li { grid-template-columns: 5rem 1fr; gap: 2rem; }
+  .steps { grid-template-columns: repeat(3, 1fr); }
+  .contact { grid-template-columns: 1fr 1fr; align-items: start; }
+  form .button { justify-self: start; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
